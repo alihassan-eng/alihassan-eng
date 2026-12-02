@@ -3,7 +3,7 @@
 
 **Full-Stack Product Engineer** building fast, secure web applications and B2B SaaS products with **Next.js, TypeScript, PostgreSQL, and AI**.
 
-- 🚀 **Currently Building:** [WebXray](https://drelvix-dun.vercel.app/) — A 30-second mobile website diagnostic tool that inspects live sites inside an iPhone 14 viewport to catch speed, security header, and SEO bottlenecks.
+- 🚀 **Currently Building:** [Drelvix](https://drelvix-dun.vercel.app/) — A 30-second mobile website diagnostic tool that inspects live sites inside an iPhone 14 viewport to catch speed, security header, and SEO bottlenecks.
 - 🛠️ **Core Focus:** Full-Stack Web Architecture, Headless Browser Automation (`Playwright`), Core Web Vitals, and Security Hardening (`CSP / HSTS`).
 - 🌍 **Location:** Punjab, Pakistan (Open to Remote Roles & Freelance Projects)
 - 📫 **Reach Me:** [core.infrastructure.lab@gmail.com](mailto:core.infrastructure.lab@gmail.com)

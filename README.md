@@ -14,7 +14,7 @@
 
 | Project | Description | Tech Stack | Live Link |
 | :--- | :--- | :--- | :--- |
-| **WebXray** | Automated 30s mobile website diagnostic SaaS with AI code fixes, Paddle payments & Resend alerts | Next.js, TypeScript, Playwright, Neon Postgres, Drizzle, Gemini AI | [webxray-virid.vercel.app](https://drelvix-dun.vercel.app/) |
+| **Drelvix** | Automated 30s mobile website diagnostic SaaS with AI code fixes, Paddle payments & Resend alerts | Next.js, TypeScript, Playwright, Neon Postgres, Drizzle, Gemini AI | [webxray-virid.vercel.app](https://drelvix-dun.vercel.app/) |
 | **Apex Fitness Platform** | Full-stack health & nutrition web app with Clerk auth, BMI/macro calculators & PDF reports | Next.js, React, TypeScript, Tailwind CSS, Clerk, Neon Postgres | [apex-fitness-platform-beta.vercel.app](https://apex-fitness-platform-beta.vercel.app/) |
 | **Apex Fitness Monolith** | Mobile-first responsive fitness architecture achieving 98 Lighthouse performance & zero WCAG violations | TypeScript, Vite, Tailwind CSS, Vitest, axe-core | [apex-fitness-monolith.vercel.app](https://apex-fitness-monolith.vercel.app/) |
 
